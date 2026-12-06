@@ -1,4 +1,3 @@
-#This is the project I built with my team in my first hackathon, being team leader..  
 # LearnFlow AI 🚀
 
 > **An AI-powered personalized learning platform that helps students understand what to learn, how to learn, and what to do next.**
